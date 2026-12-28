@@ -1,0 +1,128 @@
+{
+  "askBudget": "Please select your budget ({ranges})",
+  "wrongBudget": "I have no suggestions in that range. Please select your budget ({ranges})",
+  "suggestionsIntro": "Here are your product suggestions:-",
+  "notUnderstood": "Sorry, I did not understand your query!",
+  "products": [
+    {
+      "name": "Jeans",
+      "keywords": ["jeans", "jean", "denim"],
+      "budgets": [
+        {
+          "min": 500,
+          "max": 1000,
+          "suggestions": [
+            { "name": "Wrogn", "link": "https://www.wrogn.in" },
+            { "name": "Roadster", "link": "https://www.myntra.com" }
+          ]
+        },
+        {
+          "min": 1000,
+          "max": 1500,
+          "suggestions": [
+            { "name": "Pepe Jeans", "link": "https://www.pepejeans.in" },
+            { "name": "DNMX", "link": "https://www.ajio.com" }
+          ]
+        },
+        {
+          "min": 1500,
+          "max": 2000,
+          "suggestions": [
+            { "name": "Levi's", "link": "https://www.levi.in" },
+            { "name": "Jack & Jones", "link": "https://www.jackjones.in" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Smartphone",
+      "keywords": ["smartphone", "smartphones", "phone", "phones", "mobile", "mobiles"],
+      "budgets": [
+        {
+          "min": 10000,
+          "max": 20000,
+          "suggestions": [
+            { "name": "Redmi", "link": "https://www.mi.com/in" },
+            { "name": "Motorola", "link": "https://www.motorola.in" }
+          ]
+        },
+        {
+          "min": 20000,
+          "max": 40000,
+          "suggestions": [
+            { "name": "OnePlus", "link": "https://www.oneplus.in" },
+            { "name": "Nothing", "link": "https://in.nothing.tech" }
+          ]
+        },
+        {
+          "min": 40000,
+          "max": 80000,
+          "suggestions": [
+            { "name": "Samsung Galaxy", "link": "https://www.samsung.com/in" },
+            { "name": "Apple iPhone", "link": "https://www.apple.com/in" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Laptop",
+      "keywords": ["laptop", "laptops", "notebook", "notebooks"],
+      "budgets": [
+        {
+          "min": 30000,
+          "max": 50000,
+          "suggestions": [
+            { "name": "Acer Aspire", "link": "https://www.acer.com/in-en" },
+            { "name": "Lenovo IdeaPad", "link": "https://www.lenovo.com/in/en" }
+          ]
+        },
+        {
+          "min": 50000,
+          "max": 80000,
+          "suggestions": [
+            { "name": "HP Pavilion", "link": "https://www.hp.com/in-en" },
+            { "name": "Asus Vivobook", "link": "https://www.asus.com/in" }
+          ]
+        },
+        {
+          "min": 80000,
+          "max": 120000,
+          "suggestions": [
+            { "name": "Apple MacBook Air", "link": "https://www.apple.com/in" },
+            { "name": "Dell", "link": "https://www.dell.com/en-in" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T-Shirt",
+      "keywords": ["t-shirt", "t-shirts", "t shirt", "t shirts", "tshirt", "tshirts", "tee", "tees"],
+      "budgets": [
+        {
+          "min": 200,
+          "max": 500,
+          "suggestions": [
+            { "name": "Bewakoof", "link": "https://www.bewakoof.com" },
+            { "name": "Roadster", "link": "https://www.myntra.com" }
+          ]
+        },
+        {
+          "min": 500,
+          "max": 1000,
+          "suggestions": [
+            { "name": "The Souled Store", "link": "https://www.thesouledstore.com" },
+            { "name": "Wrogn", "link": "https://www.wrogn.in" }
+          ]
+        },
+        {
+          "min": 1000,
+          "max": 2000,
+          "suggestions": [
+            { "name": "Puma", "link": "https://in.puma.com" },
+            { "name": "Nike", "link": "https://www.nike.com/in" }
+          ]
+        }
+      ]
+    }
+  ]
+}
