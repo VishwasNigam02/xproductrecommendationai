@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Navigate, Route, Routes, useNavigate } from "react-router-dom";
+import { Navigate, Route, Routes } from "react-router-dom";
 import Header from "./components/Header";
 import Sidebar from "./components/Sidebar";
 import { getReply } from "./getReply";
@@ -14,7 +14,6 @@ function App() {
   const [history, setHistory] = useLocalStorage("conversations", []);
   const [theme, setTheme] = useLocalStorage("theme", "light");
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const navigate = useNavigate();
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
@@ -69,12 +68,6 @@ function App() {
     handleSave();
     setChat(NEW_CHAT);
     setIsMenuOpen(false);
-    navigate("/");
-  };
-
-  const handleShowHistory = () => {
-    setIsMenuOpen(false);
-    navigate("/history");
   };
 
   return (
@@ -83,7 +76,6 @@ function App() {
         isMenuOpen={isMenuOpen}
         onCloseMenu={() => setIsMenuOpen(false)}
         onNewChat={handleNewChat}
-        onShowHistory={handleShowHistory}
       />
       <div className="content">
         <Header

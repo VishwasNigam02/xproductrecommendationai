@@ -87,7 +87,7 @@ a {
   font-weight: 500;
 }
 
-.button:hover:enabled {
+.button:hover:not(:disabled) {
   filter: brightness(0.94);
 }
 
@@ -133,11 +133,12 @@ a {
   width: 100%;
   min-height: 84px;
   padding: 14px 22px;
-  border: none;
   background: var(--accent);
   color: var(--accent-text);
+  font-family: "Ubuntu", sans-serif;
   font-size: 19px;
-  text-align: left;
+  line-height: 1.2;
+  text-decoration: none;
 }
 
 .new-chat img {
@@ -157,8 +158,10 @@ a {
 
 .show-history {
   display: block;
-  width: calc(100% - 44px);
   margin: 22px;
+  font-family: "Ubuntu", sans-serif;
+  text-align: center;
+  text-decoration: none;
 }
 
 .content {
@@ -394,13 +397,6 @@ a {
   padding: 10px 22px 22px;
 }
 
-.chat-form form:first-child {
-  display: flex;
-  flex: 1;
-  gap: 14px;
-  min-width: 0;
-}
-
 .chat-form input {
   flex: 1;
   min-width: 0;
@@ -580,12 +576,8 @@ a {
     padding: 0 12px;
   }
 
-  .chat-form,
-  .chat-form form:first-child {
-    gap: 6px;
-  }
-
   .chat-form {
+    gap: 6px;
     padding: 8px;
   }
 

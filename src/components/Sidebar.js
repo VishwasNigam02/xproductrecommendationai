@@ -1,31 +1,30 @@
 import Modal from "react-modal";
 import { MdAddComment, MdClose } from "react-icons/md";
+import { Link } from "react-router-dom";
 import logo from "../assets/logo.svg";
 
-function SidebarButtons({ onNewChat, onShowHistory }) {
+function SidebarLinks({ onNewChat, onCloseMenu }) {
   return (
     <>
-      <button type="button" className="new-chat" onClick={onNewChat}>
+      <Link to="/" className="new-chat" onClick={onNewChat}>
         <img src={logo} alt="" />
         <span>Want new suggestion?</span>
         <MdAddComment aria-hidden="true" />
-      </button>
-      <button type="button" className="button show-history" onClick={onShowHistory}>
+      </Link>
+      <Link to="/history" className="button show-history" onClick={onCloseMenu}>
         Previous Suggestions
-      </button>
+      </Link>
     </>
   );
 }
 
 // Always visible on a wide screen. On a small screen the menu button opens it on top.
-function Sidebar({ isMenuOpen, onCloseMenu, onNewChat, onShowHistory }) {
-  const buttons = (
-    <SidebarButtons onNewChat={onNewChat} onShowHistory={onShowHistory} />
-  );
+function Sidebar({ isMenuOpen, onCloseMenu, onNewChat }) {
+  const links = <SidebarLinks onNewChat={onNewChat} onCloseMenu={onCloseMenu} />;
 
   return (
     <>
-      <aside className="sidebar">{buttons}</aside>
+      <aside className="sidebar">{links}</aside>
       <Modal
         isOpen={isMenuOpen}
         onRequestClose={onCloseMenu}
@@ -36,7 +35,7 @@ function Sidebar({ isMenuOpen, onCloseMenu, onNewChat, onShowHistory }) {
         <button type="button" className="close-menu" onClick={onCloseMenu}>
           Close <MdClose aria-hidden="true" />
         </button>
-        {buttons}
+        {links}
       </Modal>
     </>
   );
