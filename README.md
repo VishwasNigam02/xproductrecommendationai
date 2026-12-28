@@ -2,6 +2,8 @@
 
 A React chatbot that suggests products for your budget. Its replies are predefined in a JSON file, so it needs no server or AI service.
 
+**Live demo:** https://xproductrecommendationai-five.vercel.app
+
 ## Features
 
 - **Chat:** ask for jeans, a smartphone, a laptop or a T-shirt, or pick one from the cards. The bot asks for your budget, then suggests products.
